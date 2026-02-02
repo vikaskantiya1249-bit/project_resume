@@ -1,0 +1,12 @@
+function analyzeResume() {
+  const file = document.getElementById("resume").files[0];
+  if (!file) {
+    alert("Please upload a resume");
+    return;
+  }
+  document.getElementById("result").innerHTML = `
+    <h3>Result</h3>
+    <p><b>Skills:</b> Python, AI, MongoDB</p>
+    <p><b>Score:</b> 75%</p>
+  `;
+}
